@@ -12,7 +12,8 @@
 status](https://www.r-pkg.org/badges/version/zonebuilder)](https://CRAN.R-project.org/package=zonebuilder)
 [![CRAN RStudio mirror
 downloads](https://cranlogs.r-pkg.org/badges/grand-total/zonebuilder)](https://www.r-pkg.org/pkg/zonebuilder)
-[DOI](https://doi.org/10.5311/JOSIS.2022.24.172) <!-- badges: end -->
+[DOI](https://doi.org/10.5311/JOSIS.2022.24.172)
+[![CODECHECK](https://codecheck.org.uk/img/codeworks-badge.svg)](https://doi.org/10.5281/zenodo.17059066) <!-- badges: end -->
 
 The goal of zonebuilder is to break up large geographic regions such as
 cities into manageable zones. Zoning systems are important in many
